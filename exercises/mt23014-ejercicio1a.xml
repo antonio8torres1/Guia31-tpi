@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml-stylesheet type="text/css" href="../static/mt23014-ejercicio1a.css" ?>
+<!-- ejemplo1.xml  MT23014 -->
+<fichero>
+<ficha id="1" fechaingreso="1/11/2012">
+<nombre>Antonio</nombre>
+<apellido>Barbero</apellido>
+<direccion>Calle de Los Andes, 45</direccion>
+</ficha>
+
+<ficha id="2" fechaingreso="16/09/2025">
+<nombre>Bryan Antonio</nombre>
+<apellido>Martinez Torres</apellido>
+<direccion>El salvador, San salvador</direccion>
+<telefono>1000-1000</telefono>
+<email>mt23014@ues.edu.sv</email>
+<enlace
+            url="https://antonio8torres1.github.io/guia21c-site/"
+        >Web site personal</enlace>
+</ficha>
+<a href="../index.html" xmlns="http://www.w3.org/1999/xhtml">HOME</a>
+
+</fichero>

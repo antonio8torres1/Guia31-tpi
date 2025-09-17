@@ -1,0 +1,33 @@
+fichero {
+    display: block;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+
+ficha {
+    display: block;
+    margin: 10px 0;
+}
+
+nombre,
+apellido {
+    display: inline-block;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+direccion,
+telefono,
+email,
+enlace,
+dui,
+iss,
+afp {
+    display: block;
+    margin-left: 15px;
+    margin-top: 3px;
+}
+
+enlace {
+    text-decoration: underline;
+}

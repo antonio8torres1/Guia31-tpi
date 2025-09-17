@@ -1,0 +1,40 @@
+{
+  "ficha": [
+    {
+      "@attributes": {
+        "id": "1",
+        "fechaingreso": "1/11/2012"
+      },
+      "nombre": "Antonio",
+      "apellido": "Barbero",
+      "direccion": "Calle de Los Andes, 45"
+    },
+    {
+      "@attributes": {
+        "id": "2",
+        "fechaingreso": "16/09/2025"
+      },
+      "nombre": "Bryan Antonio",
+      "apellido": "Martinez Torres",
+      "direccion": "El salvador, San salvador",
+      "telefono": "1000-1000",
+      "email": "mt23014@ues.edu.sv",
+      "enlace": "Web site personal"
+    },
+    {
+      "@attributes": {
+        "id": "3",
+        "fechaingreso": "16/09/2025"
+      },
+      "nombre": "Carlos",
+      "apellido": "Hernandez",
+      "direccion": "El salvador, San salvador",
+      "telefono": "1000-2222",
+      "email": "admin@gmail.com",
+      "enlace": "Web site personal",
+      "dui": "0000000-0",
+      "iss": "0000000-0000000",
+      "afp": "0000-0000-0000"
+    }
+  ]
+}

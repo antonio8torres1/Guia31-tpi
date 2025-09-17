@@ -1,0 +1,21 @@
+pais {
+    display: block;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+
+departamento {
+    display: block;
+    margin: 8px 0 8px 15px;
+}
+
+cabecera,
+habitantes,
+altura {
+    display: block;
+    margin-left: 20px;
+}
+
+nombre {
+    font-weight: bold;
+}

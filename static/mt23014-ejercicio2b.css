@@ -1,0 +1,40 @@
+pais {
+    display: block;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+
+moneda,
+codigotelefono {
+    display: block;
+    margin-left: 10px;
+    margin-top: 3px;
+}
+
+idiomas,
+municipios {
+    display: block;
+    margin-left: 15px;
+    margin-top: 3px;
+}
+
+idioma,
+municipio {
+    display: block;
+    margin-left: 20px;
+    margin-top: 2px;
+}
+
+departamento {
+    display: block;
+    margin: 10px 0 10px 15px;
+}
+
+cabecera,
+habitantes,
+altura,
+Area {
+    display: block;
+    margin-left: 20px;
+    margin-top: 3px;
+}
